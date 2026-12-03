@@ -12,11 +12,11 @@ Now my goal is to grind fundamentals in a few specific languages such as, C, Pyt
 and multiple cyber security concepts. This way I will have lots of repetition building things 
 and be more knowledgeable and efficient as a researcher and an engineer.
 
-## Now lets get to the code.
+### Now lets get to the code.
 
 My Python fundamentals are a little rusty although the language is very readable. I have 
 recently been doing freecodecamp exercises and am about halfway through but it feels like 
 I was entering tutorial hell and decided to use what I know plus a few documentation
 references to make a working tool/concept.
 
-## Here is version 1
+### Here is version 1
