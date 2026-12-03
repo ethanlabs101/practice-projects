@@ -1,7 +1,7 @@
 ## Port Scanner - Python
 
 Lately, I have been experimenting with web-application pentesting, and network pentesting.
-I've been working with tools like ping, nmap, metasploit, sqlmap, burpsuite as well as,
+I've been working with tools like ping, nmap, metasploit, sqlmap, burpsuite as well as
 studying portswigger sql injection coursework and labs. 
 
 In the past I have built things that were interesting to me or fun or looked cool and those
