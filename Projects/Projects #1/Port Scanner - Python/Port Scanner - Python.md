@@ -30,6 +30,8 @@ references to make a working tool/concept.
 
 ```python
 
+## -- Version 1.0.0
+
 import socket, sys, subprocess
 
 def scanTarget(host, ports):
@@ -97,5 +99,6 @@ else:
     sys.exit()
 
 ```
+***See V1.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v1.0.0.py)
 
 </details>
