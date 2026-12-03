@@ -9,8 +9,8 @@ things are amazing and will continue, but they are essentially building blocks f
 where I want to be in the coming future. 
 
 Now my goal is to grind fundamentals in a few specific languages such as, C, Python, Bash,
-and multiple cyber security concepts. This way I will have lots of repetition building things 
-and be more knowledgeable and efficient as a researcher and an engineer.
+and learn multiple cyber security concepts to become more efficient and experienced as a
+researcher and engineer.
 
 ---
 
