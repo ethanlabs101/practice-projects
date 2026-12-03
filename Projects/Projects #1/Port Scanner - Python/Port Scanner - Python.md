@@ -102,3 +102,42 @@ else:
 ***See V1.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v1.0.0.py)***
 
 </details>
+
+### What v1.0.0 does
+
+- Takes a target host from the user
+- Pings it first to check it's alive
+- If the host doesn't answer ping, gives a manual "scan anyway?" override with a retry loop - Simular to -Pn in nmap
+- Takes a port range, validates it, clamps it to a legal max
+- Scans TCP ports and reports which are OPEN
+- Counts open vs closed and prints a summary
+- Never crashes on bad input - handles non-numbers, empty input, out-of-range, and unresolvable domains gracefully
+
+---
+
+### Python concepts learned/used
+
+- socket module - TCP sockets, connect_ex, settimeout, close
+- Functions with parameters - scanTarget(host, ports), ping(host)
+- for loops + range() - range(1, ports +1)
+- while loops - the retry loop
+- if/elif/else and why elif/else branches can be unreachable (scope)
+- try/except - catching ValueError and socket.gaierror, specifically (not bare except)
+- subprocess.run() - running shell commands, reading returncode, capturing output
+- Type conversion - int(), and that input() always returns a string
+- Truthiness vs equality - the host == True and 1 == True gotchas
+- Boolean logic - and / or, chained comparisons
+- Scope - local vs global, UnboundLocalError error
+- sys.exit(), string methods (.lower()), f-strings, None vs null
+
+---
+
+### Security concepts
+
+- Host liveness checks (ping) and that ICMP gets blocked - exactly why nmap -Pn exists
+- Port scanning = network recon, the scanning/enumeration phase of the attach chain
+- TCP connect = port open
+- Avoiding command injection - passing subprocess a list, not shell=True with a string
+- Defensive programming - never trusting the user input with input validation
+
+---
