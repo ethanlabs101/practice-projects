@@ -5,4 +5,4 @@ Project #1: [Port Scanner - Python](https://github.com/ethanlabs101/practice-pro
 
 ---
 
-If you want to see my basic exercises and future certifications, and etc exercises they are included in this repo: []()
+If you want to see my basic exercises and future certifications, and etc exercises they are included in this [repo](https://github.com/ethanlabs101/ethanlabs101-certifications)
