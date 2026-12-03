@@ -1,3 +1,5 @@
+## -- Version 1.0.0
+
 import socket, sys, subprocess
 
 def scanTarget(host, ports):
