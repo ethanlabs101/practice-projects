@@ -1,9 +1,7 @@
 import socket, sys, subprocess
 
-### - Version 2.0.0
-# Need to learn how to lock down UDP pretty sure its a false-positive currently,
-# Should become like nmap -sU
-
+## - Version 2.0.0
+# Need to lock down UDP should become like nmap -sU
 
 def optionOne():
     cflag = True
