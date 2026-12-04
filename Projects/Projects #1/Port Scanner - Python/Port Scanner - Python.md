@@ -150,11 +150,10 @@ else:
 <summary><b><code>v2.0.0</code></b></summary>
 
 ```python
-import socket, sys, subprocess
-
 ## -- Version 2.0.0
 # Need to lock down UDP should become like nmap -sU
 
+import socket, sys, subprocess
 
 def optionOne():
     cflag = True
