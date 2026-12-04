@@ -1,5 +1,7 @@
 ## Port Scanner - Python
 
+***PScan - a menu-driven TCP port scanner built in Python while learning network fundamentals."
+
 Lately, I have been experimenting with web-application pentesting, and network pentesting.
 I've been working with tools like ping, nmap, metasploit, sqlmap, burpsuite as well as
 studying portswigger sql injection coursework and labs. 
