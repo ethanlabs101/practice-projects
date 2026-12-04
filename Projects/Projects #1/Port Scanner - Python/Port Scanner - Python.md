@@ -23,7 +23,7 @@ references to make a working tool/concept.
 
 ---
 
-### Here is version 1
+### Click the version below to explore each version + documentation
 
 <details>
 <summary><b><code>v1.0.0</code></b></summary>
@@ -101,8 +101,6 @@ else:
 ```
 ***See V1.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v1.0.0.py)***
 
-</details>
-
 ### What v1.0.0 does
 
 - Takes a target host from the user
@@ -140,9 +138,7 @@ else:
 - Avoiding command injection - passing subprocess a list, not shell=True with a string
 - Defensive programming - never trusting the user input with input validation
 
----
-
-### Here is version 2
+</details>
 
 <details>
 <summary><b><code>v2.0.0</code></b></summary>
@@ -299,6 +295,6 @@ mainMenu()
 ```
 ***See V2.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v2.0.0.py)***
 
-</details>
-
 ### What changed in v2.0.0
+
+</details>
