@@ -295,6 +295,30 @@ mainMenu()
 ```
 ***See V2.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v2.0.0.py)***
 
-### What changed in v2.0.0
+### What's new in v2.0.0
+- A menu-driven CLI with a while True main loop and a figlet banner
+- Modularized into small functions - mainMenu, optionOne/Two, infoPrompt, etc
+- A cflag boolean threaded through the call chain to route TCP vs UDP from one code path
+- A replay loop (continueMessage) so you can scan again without restarting
+- Menu input validation (try/except on the choice) and dispatch via if/elif
+- UDP mode coming soon
+
+---
+
+## Concepts learned/used
+
+- Program architecture - splitting one script into coordinated functions
+- Control flow across a call chain
+- while True as an app's main loop
+- Socket types - SOCK_STREAM (TCP) vs SOCK_DGRAM (UDP)
+- Raw strings(r"""...""") for the banner
+- Passing flags/parameters to parameterize behavior
+
+---
+
+## v3.0.0 Ideas
+
+- Raw sockets handling - UDP scanning capabilities
+- multi-threads - more scanning speed and efficiency
 
 </details>
