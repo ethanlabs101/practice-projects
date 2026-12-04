@@ -1,7 +1,7 @@
-import socket, sys, subprocess
-
 ## -- Version 2.0.0
 # Need to lock down UDP should become like nmap -sU
+
+import socket, sys, subprocess
 
 def optionOne():
     cflag = True
