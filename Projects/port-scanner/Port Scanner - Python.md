@@ -107,7 +107,7 @@ else:
     sys.exit()
 
 ```
-***See V1.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v1.0.0.py)***
+***See V1.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/port-scanner/pscan-v1.0.0.py)***
 
 ### What v1.0.0 does
 
