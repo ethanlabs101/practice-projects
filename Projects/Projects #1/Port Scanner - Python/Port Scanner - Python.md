@@ -16,7 +16,7 @@ researcher and engineer.
 
 ### Notice:
 
-***“For use only against systems you own or are explicitly authorized to test.”***
+***For use only against systems you own or are explicitly authorized to test.***
 
 ---
 
