@@ -300,7 +300,7 @@ def mainMenu():
 mainMenu()
 
 ```
-***See V2.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/Projects%20%231/Port%20Scanner%20-%20Python/pscan-v2.0.0.py)***
+***See V2.0.0 [Source](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/port-scanner/pscan-v2.0.0.py)***
 
 ### What's new in v2.0.0
 - A menu-driven CLI with a while True main loop and a figlet banner
