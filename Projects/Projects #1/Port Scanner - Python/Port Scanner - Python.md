@@ -14,6 +14,12 @@ researcher and engineer.
 
 ---
 
+### Notice:
+
+***“For use only against systems you own or are explicitly authorized to test.”***
+
+---
+
 ### Now lets get to the code.
 
 My Python fundamentals are a little rusty but the language is very readable. I have 
