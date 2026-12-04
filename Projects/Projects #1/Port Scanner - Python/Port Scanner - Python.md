@@ -105,7 +105,7 @@ else:
 
 - Takes a target host from the user
 - Pings it first to check it's alive
-- If the host doesn't answer ping, gives a manual "scan anyway?" override with a retry loop - Simular to -Pn in nmap
+- If the host doesn't answer ping, gives a manual "scan anyway?" override with a retry loop - Similar to -Pn in nmap
 - Takes a port range, validates it, clamps it to a legal max
 - Scans TCP ports and reports which are OPEN
 - Counts open vs closed and prints a summary
@@ -125,7 +125,7 @@ else:
 - Type conversion - int(), and that input() always returns a string
 - Truthiness vs equality - the host == True and 1 == True gotchas
 - Boolean logic - and / or, chained comparisons
-- Scope - local vs global, UnboundLocalError error
+- Scope - local vs global, UnboundLocalError
 - sys.exit(), string methods (.lower()), f-strings, None vs null
 
 ---
@@ -133,7 +133,7 @@ else:
 ### Security concepts
 
 - Host liveness checks (ping) and that ICMP gets blocked - exactly why nmap -Pn exists
-- Port scanning = network recon, the scanning/enumeration phase of the attach chain
+- Port scanning = network recon, the scanning/enumeration phase of the attack chain
 - TCP connect = port open
 - Avoiding command injection - passing subprocess a list, not shell=True with a string
 - Defensive programming - never trusting the user input with input validation
