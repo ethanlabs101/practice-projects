@@ -1,6 +1,6 @@
 import socket, sys, subprocess
 
-## - Version 2.0.0
+## -- Version 2.0.0
 # Need to lock down UDP should become like nmap -sU
 
 def optionOne():
