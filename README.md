@@ -1,4 +1,4 @@
-***A small collection of practice tools and programs to help grow my fundamentals and document what they do, why I chose to create them, and what I learned. (NO AI used here.)***
+***A small collection of practice tools and programs to help grow my fundamentals and document what they do, why I chose to create them, and what I learned.***
 
 Project #1: [Port Scanner - Python](https://github.com/ethanlabs101/practice-projects/blob/main/Projects/port-scanner/port-scanner.md)
 
