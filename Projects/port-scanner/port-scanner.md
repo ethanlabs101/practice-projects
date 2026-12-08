@@ -332,7 +332,7 @@ mainMenu()
 
 <details>
 <summary><b><code>v3.0.0</code></b></summary>
-## Coming Soon 
-    
+
+## Coming soon
 PScan turned into an actual small project so it now has its own [repo](https://github.com/ethanlabs101/PScan)
 </details>
