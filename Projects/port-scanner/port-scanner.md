@@ -329,3 +329,9 @@ mainMenu()
 - multi-threads - more scanning speed and efficiency
 
 </details>
+
+<details>
+<summary><b><code>v3.0.0</code></b></summary>
+    ## Coming Soon
+    PScan turned into an actual small project so it now has its own [repo](https://github.com/ethanlabs101/PScan)
+</details>
